@@ -88,14 +88,16 @@ await channel.BasicConsumeAsync(queue: "hello-queue", autoAck: false, consumer: 
 1. **Configure:** Make sure you created `appsettings.json` as described above.
 2. **Run Subscriber:**
 ```bash
-dotnet run --project Subscriber
+cd ../RabbitMqStarterProject.Subscriber
+dotnet run
 
 ```
 
 
 3. **Run Publisher:**
 ```bash
-dotnet run --project Publisher
+cd ../RabbitMqStarterProject.Publisher
+dotnet run
 
 ```
 
@@ -187,14 +189,16 @@ await channel.BasicConsumeAsync(queue: "hello-queue", autoAck: false, consumer: 
 1. **Ayarlar:** `appsettings.json` dosyasını oluşturduğunuzdan emin olun.
 2. **Subscriber'ı Başlat:**
 ```bash
-dotnet run --project Subscriber
+cd ../RabbitMqStarterProject.Subscriber
+dotnet run
 
 ```
 
 
 3. **Publisher'ı Başlat:**
 ```bash
-dotnet run --project Publisher
+cd ../RabbitMqStarterProject.Publisher
+dotnet run
 
 ```
 
