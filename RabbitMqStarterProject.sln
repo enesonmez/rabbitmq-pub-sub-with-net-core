@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RabbitMqStarterProject.Publisher", "RabbitMqStarterProject.Publisher\RabbitMqStarterProject.Publisher.csproj", "{484CAFB7-0EE9-4DCA-B729-ECDC4271D3B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RabbitMqStarterProject.Subscriber", "RabbitMqStarterProject.Subscriber\RabbitMqStarterProject.Subscriber.csproj", "{776CB088-38FD-4B12-9ACE-2AA1C2F604CE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{484CAFB7-0EE9-4DCA-B729-ECDC4271D3B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{484CAFB7-0EE9-4DCA-B729-ECDC4271D3B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{484CAFB7-0EE9-4DCA-B729-ECDC4271D3B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{484CAFB7-0EE9-4DCA-B729-ECDC4271D3B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{776CB088-38FD-4B12-9ACE-2AA1C2F604CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{776CB088-38FD-4B12-9ACE-2AA1C2F604CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{776CB088-38FD-4B12-9ACE-2AA1C2F604CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{776CB088-38FD-4B12-9ACE-2AA1C2F604CE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
